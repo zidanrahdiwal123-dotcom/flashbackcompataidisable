@@ -1,0 +1,19 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "dev.compat.fbactorsdaot.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "TakeRecorderMixin",
+    "OdmUpdateMixin",
+    "BladeBroadcastMixin",
+    "TorpedoHitboxMixin",
+    "ClientSendMixin",
+    "ActorManagerMixin",
+    "TakeStoreDeleteMixin",
+    "MobTickerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

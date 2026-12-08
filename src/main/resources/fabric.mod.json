@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "fbactors_daot_compat",
+  "version": "${version}",
+  "name": "Flashback Actors x Danny's AOT Compat",
+  "description": "Records Danny's AOT ODM hook/swing state into Flashback Actors takes and replays it on the actors.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.compat.fbactorsdaot.FbActorsDaotCompat"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "fbactors_daot_compat.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "dannys-aot": "*",
+    "fbactors": "*",
+    "flashback": "*"
+  }
+}
